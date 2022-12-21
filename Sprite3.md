@@ -1,58 +1,58 @@
 # Sprite3
-Sprite3 files are suprisingly stright forward. Sprite3s are afterall just glorified zips.
+Like .sb3s, .sprite3s are glorified .zip folders. This page contains documentation about .sprite3s, in particular their .json files.
 
 * Directory
 The directory contains the raw images of all the costumes and a sprite.json. Images are stores as Scalable Vector Graphics (svgs) or Portable Network Graphics (pngs)
 
-## Sprite.json
+## sprite.json
 * isStage (bool)
 
-Very Strightforward. Is the sprite the stage? False by defualt
+Is true if the sprite is the stage.
 
 * name (string)
 
-Again, very straightforward. The name of the sprite.
+The name of the sprite.
 
 * Variables (array)
 
-Variables are special. They don't store variables the sprite uses but rather local variables limited to the sprite. Global variables are aquired from the sb3 file when imported to a project. Variables are also encrypted with md5 encryption
+An array of variables. The variables here are only local ones, aka variables for "this sprite only". They're also .md5 encrypted.
 
 * List (array)
 
-As with variables, Lists are special. They store local lists limited to the sprite.Global lists are aquired from the sb3 file when imported to a project. Lists are also encrypted with md5 encryption.
+An array of lists. The lists here are only local ones, aka lists for "this sprite only". They're also .md5 encrypted.
 
 * Broadcasts
 
-Requires more research. Believed to broadcasts create by the sprite, not recieved ones.
+Requires more research. Believed to broadcasts create by the sprite, not received ones.
 
 * Comments
    
- Stores comments
+ Stores comment data.
       
    * blockID (string)
 
-   The block the comment belongs to. Null if none.
+   The block the comment belongs to. Null if not attached to any.
 
    * x (int)
 
-   The comments x position
+   The comment's x position.
 
    * y (int)
 
-   The comments y position
+   The comment's y position.
 
    * Width (int)
 
-   The width of the comment when not minimized.
+   The width of the comment when not minimised.
 
-   * Hieght (int)
+   * Height (int)
 
-   The hieght of the comment when not minimized
+   The height of the comment when not minimised.
 
-   * Minimized (bool)
+   * Minimised (bool)
 
-   Determines whether the comment is minimized. False by defualt.
+   Determines whether the comment is minimised. False by default.
 
-   * text (String)
+   * Text (String)
 
-   The text in the comment
+   The text in the comment.
